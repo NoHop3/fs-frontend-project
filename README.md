@@ -2,7 +2,7 @@
 
 Personal portfolio site. Single page: intro, selected work, about, contact.
 
-Live at [stgdev.netlify.app](https://stgdev.netlify.app).
+Live at [iamstefang.netlify.app](https://stgdev.netlify.app).
 
 ## Stack
 
